@@ -1,13 +1,14 @@
 # Windward public pages
 
-Static support and privacy pages for the standalone Apple Watch barometer by Alexey Shtol.
+Static English landing, support and privacy pages for the standalone Apple Watch barometer by Alexey Shtol.
 
-Only public website files live in this repository. No application source, credentials or API keys are included.
+This directory contains only public website files. The separate `AlexXF73/windward-site` repository hosts the published copy; no application source, credentials or API keys belong in it.
 
 ## GitHub Pages
 
-Publish from branch `main`, folder `/(root)` in Settings → Pages. No build tools, tracking scripts, cookies, external font requests or dependencies are required.
+Copy this directory's contents to the root of `AlexXF73/windward-site` when publishing, then use branch `main`, folder `/(root)` in Settings → Pages. No build tools, tracking scripts, cookies, external font requests or dependencies are required.
 
+- Home: https://alexxf73.github.io/windward-site/
 - Support: https://alexxf73.github.io/windward-site/support/
 - Privacy: https://alexxf73.github.io/windward-site/privacy/
 
